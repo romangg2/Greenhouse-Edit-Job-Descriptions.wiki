@@ -1,3 +1,5 @@
+**Greenhouse How To: Edit Job Descriptions**
+
 1. Go into GH 
 2. Click “All Jobs”
 ![](https://d2mxuefqeaa7sj.cloudfront.net/s_3972C62E8DF55DD43F77ABD72671849218BD875B9A157CF5DB5A54D82AA7FD8A_1533235077113_Screen+Shot+2018-08-02+at+11.37.43+AM.png)
